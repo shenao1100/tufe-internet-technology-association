@@ -1,5 +1,11 @@
-# Vue 3 + Vite
+# ITA Fans网站官方仓库
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+<img src="https://github.com/ITA-Fans/ITA-Fans/blob/main/src/assets/logo100.png?raw=true">
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+ITA Fans是一个[遵循MIT协议开源](https://opensource.org/license/MIT)的天津财经大学网络协会第三方网站
+
+Logo源于2024年讨论的新方案，为符合扁平化设计有所修改
+
+---
+
+<small>ITA Fans的设立离不开诸如[daisyUI](https://daisyui.com/)这样优秀的开源项目的支持</small>
