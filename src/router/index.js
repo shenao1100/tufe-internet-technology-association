@@ -6,6 +6,8 @@ import PlanDepart from "../components/planDepartPage/PlanDepart.vue";
 import TrophyGroup from "../components/trophyGroupPage/TrophyGroup.vue";
 import DepartmentPersonal from "../components/departmentPersonal/DepartmentPersonal.vue";
 import About from "../components/about/About.vue";
+import DocumentIndex from "../components/document/DocumentIndex.vue";
+
 const routes = [
     { path: '/', component: IndexPage, name: 'Home' },
     { path: '/techDepart', component: TechDepart, name: 'TechDepart' },
@@ -14,6 +16,7 @@ const routes = [
     { path: '/trophyGroup', component: TrophyGroup, name: 'TrophyGroup' },
     { path: '/departmentPersonal', component: DepartmentPersonal, name: 'DepartmentPersonal' },
     { path: '/about', component: About, name: 'About' },
+    { path: '/document', component: DocumentIndex, name: 'DocumentIndex' },
 ]
 
 const router = createRouter({

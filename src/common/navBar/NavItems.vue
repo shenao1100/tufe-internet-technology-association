@@ -7,14 +7,14 @@
     <router-link to="/trophyGroup"><li><b>奖杯小组🏆</b></li></router-link>
     <router-link to="/departmentPersonal"><li><b>部门架构</b></li></router-link>
     <router-link to="/about"><li><b>关于</b></li></router-link>
-    <!--li>
+    <li>
       <details>
-        <summary>更多</summary>
-        <ul class="p-2">
-          <li><a>关于</a></li>
+        <summary><b>更多</b></summary>
+        <ul>
+          <router-link to="/document"><li><a style="min-width: 20vw">历年面试题下载</a></li></router-link>
         </ul>
       </details>
-    </li-->
+    </li>
   </ul>
 </template>
 <script setup lang="ts">

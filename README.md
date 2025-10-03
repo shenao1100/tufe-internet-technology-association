@@ -1,6 +1,6 @@
 # ITA Fans网站官方仓库
 
-<img src="https://github.com/ITA-Fans/ITA-Fans/blob/main/src/assets/logo100.png?raw=true">
+<img src="https://github.com/shenao1100/tufe-internet-technology-association/blob/main/src/assets/logo100.png?raw=true">
 
 ITA Fans是一个[遵循MIT协议开源](https://opensource.org/license/MIT)的天津财经大学网络协会第三方网站
 

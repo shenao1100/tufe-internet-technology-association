@@ -11,9 +11,9 @@
         <h2 class="card-title text-lg md:text-xl font-semibold">ITA Fans</h2>
         <p class="text-sm md:text-base">ITA Fans是一个对所有人开放，开源的第三方网站</p>
         <p class="text-sm md:text-base">Logo有修改</p>
-        <p class="text-sm md:text-base">地址: <b>待定</b></p>
+        <p class="text-sm md:text-base">地址: <b>https://github.com/shenao1100/tufe-internet-technology-association</b></p>
         <div class="card-actions justify-end mt-2">
-          <a href="#">
+          <a href="https://github.com/shenao1100/tufe-internet-technology-association">
             <button class="btn btn-primary btn-sm md:btn-md">Github</button>
           </a>
         </div>
