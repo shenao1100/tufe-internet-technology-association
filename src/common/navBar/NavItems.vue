@@ -12,6 +12,7 @@
         <summary><b>更多</b></summary>
         <ul>
           <router-link to="/document"><li><a style="min-width: 20vw">历年面试题下载</a></li></router-link>
+          <router-link to="/enroll2025"><li><a style="min-width: 20vw">2025年技术部录取名单</a></li></router-link>
         </ul>
       </details>
     </li>
